@@ -1,0 +1,34 @@
+# NOTES
+
+Tested and working! Yay!
+
+
+# Manually solder
+
+ * 74F373
+ * Audio connectors
+ * Am78C201AKC
+ * SIMM connector
+ * 16.9344 MHz crystal
+ * CAT93C66 Serial EEPROM
+
+Optional:
+
+ * 29F800 Parallel EEPROM
+
+
+# IC confusion
+
+## Generic amplifier
+
+ * Original had a TL082C
+ * It was replaced by a TLE2062
+ * We use a TL082 from JLC
+
+
+## Audio amplifier
+
+ * Original design had a MS6308
+ * It was replaced by a TDA1308 for some reason
+ * We replaced it with a OPA1656
+
