@@ -2,22 +2,29 @@
 
 Tested and working! Yay!
 
+# Version 1.02
+
+ * Removed JP8
+ * JLC audio connectors
+ * JLC op-amps
+ * Don't solder pin header for VCC/GND to pin 43 on U2
+ * Add solder jumpers for VCC/GND to pin 43 on U2
+ * LED resistors 10k (instead of blindingly bright 1k)
+
 
 # Manually solder
 
- * 74F373
- * Audio connectors
+ * 74F373/74AHCT373
  * Am78C201AKC
  * SIMM connector
  * 16.9344 MHz crystal
- * CAT93C66 Serial EEPROM
 
 Optional:
 
  * 29F800 Parallel EEPROM
 
 
-# IC confusion
+# Old notes about IC confusion
 
 ## Generic amplifier
 
