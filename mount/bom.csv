@@ -25,6 +25,6 @@ Comment,Designator,Footprint,LCSC
 "7905_TO220","U22","Package_TO_SOT_SMD:TO-263-2","C38742"
 "CAT93C66","U30","Package_SO:SO-8_3.9x4.9mm_P1.27mm","C30841"
 "74LS32","U40","Package_SO:SO-14_3.9x8.65mm_P1.27mm","C7168"
-$TL082","U60","Package_SO:SO-8_3.9x4.9mm_P1.27mm","C6966"
+"TL082","U60","Package_SO:SO-8_3.9x4.9mm_P1.27mm","C6966"
 "TDA1308","U70","Package_SO:SO-8_3.9x4.9mm_P1.27mm","C1849431"
 "24.576MHz","X17","Crystals:Crystal_HC49-U_Vertical","C2214"
