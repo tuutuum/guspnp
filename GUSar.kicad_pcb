@@ -9263,7 +9263,7 @@
   (gr_line (start 135.128 156.464) (end 140.208 156.464) (layer "Edge.Cuts") (width 0.05) (tstamp e9212758-5eac-4eb5-9467-afbee596a406))
   (gr_line (start 140.208 163.83) (end 140.462 164.084) (layer "Edge.Cuts") (width 0.05) (tstamp ea332be6-8c61-4270-a7c1-7123e909e17e))
   (gr_line (start 86.868 156.464) (end 86.868 163.83) (layer "Edge.Cuts") (width 0.05) (tstamp f63222ce-2c6a-4b60-b441-317ee030bf06))
-  (gr_text "Reversed-egnireeded by David E Larsson 2022-09-12" (at 100.33 154.178) (layer "F.SilkS") (tstamp 0b816b1c-5512-4924-9e12-75acf56b7b4f)
+  (gr_text "Reverse-egnireeded by David E Larsson 2022-09-12" (at 100.33 154.178) (layer "F.SilkS") (tstamp 0b816b1c-5512-4924-9e12-75acf56b7b4f)
     (effects (font (size 1 1) (thickness 0.15)))
   )
   (gr_text "VDDA OK" (at 81.788 67.818) (layer "F.SilkS") (tstamp 31568d38-188a-4c9f-9282-fc36a697b4c3)
