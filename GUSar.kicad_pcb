@@ -9351,7 +9351,7 @@
   (gr_text "-5V OK" (at 80.772 74.168) (layer "F.SilkS") (tstamp 3a4d1940-25f3-4c60-87a8-8a1198ee6af7)
     (effects (font (size 1 1) (thickness 0.15)))
   )
-  (gr_text "GUS Clone Board v1.03\nbased on Am78C201AKC" (at 95.8088 152.9842) (layer "F.SilkS") (tstamp 406d85d7-85c7-4eed-a026-193948128f9b)
+  (gr_text "GUS Clone Board v1.03" (at 227.4824 59.436) (layer "F.SilkS") (tstamp 406d85d7-85c7-4eed-a026-193948128f9b)
     (effects (font (size 1.9 1.9) (thickness 0.15)))
   )
   (gr_text "+5V" (at 85.09 131.318) (layer "F.SilkS") (tstamp 4809857b-bce9-4670-976c-b8529bb46320)
