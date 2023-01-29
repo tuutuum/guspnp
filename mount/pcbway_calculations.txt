@@ -1,0 +1,43 @@
+Unique parts:
+SMD: 23
+THT: 4
+
+SMD total:	1244
+Unique:		21
+
+470 pF:		45
+6.8 pF:		85
+22 pf:		63
+LEDs:		23
+20k:		55
++5V reg:	10
+TL082 amp:	10
+74'32:		10
+10k:		175
+0:			20
+2k2:		45
+200:		35
+22k:		25
+390:		25
+16k9:		20
+5k1:		155
+100nF:		303
+PnP ROM:	10
+-5V reg:	10
+1nF:		20
+2.2µF:		100
+
+
+
+
+THT total:	202
+THT unique:	6
+
+24MHz:		10
+10µF:		121
+DB15:		10
+4-pin conn:	21
+audio conn:	30
+opamp:		10
+
+
